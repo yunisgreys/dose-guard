@@ -1,0 +1,14 @@
+{
+  "name": "dose-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "test": "npm run build && node --test tests/models.mjs",
+    "verify": "npm run build && node tests/report.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,78 @@
+
+> dose-guard@1.0.0 test
+> npm run build && node --test tests/models.mjs
+
+
+> dose-guard@1.0.0 build
+> tsc && node build.mjs
+
+TAP version 13
+# Subtest: M/M/1/1 analytic reference
+ok 1 - M/M/1/1 analytic reference
+  ---
+  duration_ms: 1.666229
+  type: 'test'
+  ...
+# Subtest: queue normalization and detailed balance
+ok 2 - queue normalization and detailed balance
+  ---
+  duration_ms: 0.785104
+  type: 'test'
+  ...
+# Subtest: recommended capacity at morning and sync peaks
+ok 3 - recommended capacity at morning and sync peaks
+  ---
+  duration_ms: 1.169302
+  type: 'test'
+  ...
+# Subtest: absorbing Markov chain
+ok 4 - absorbing Markov chain
+  ---
+  duration_ms: 0.608662
+  type: 'test'
+  ...
+# Subtest: entropy exact keyspace
+ok 5 - entropy exact keyspace
+  ---
+  duration_ms: 0.166857
+  type: 'test'
+  ...
+# Subtest: game indifference for both players
+ok 6 - game indifference for both players
+  ---
+  duration_ms: 0.123142
+  type: 'test'
+  ...
+# Subtest: availability baseline and redundancy
+ok 7 - availability baseline and redundancy
+  ---
+  duration_ms: 0.094089
+  type: 'test'
+  ...
+# Subtest: seeded FAIR reproducibility and quantile ordering
+ok 8 - seeded FAIR reproducibility and quantile ordering
+  ---
+  duration_ms: 16.33485
+  type: 'test'
+  ...
+# Subtest: Poisson interval moments
+ok 9 - Poisson interval moments
+  ---
+  duration_ms: 4.232641
+  type: 'test'
+  ...
+# Subtest: Z-score and constant history
+ok 10 - Z-score and constant history
+  ---
+  duration_ms: 0.374154
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 80.004164
